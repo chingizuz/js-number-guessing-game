@@ -1,0 +1,114 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Press Start 2P", system-ui, sans-serif;
+}
+
+body {
+  background: radial-gradient(circle at center, #0f0f1a, #000);
+  color: #00ff9f;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.all {
+  text-align: center;
+  background: rgba(20, 20, 40, 0.9);
+  padding: 40px;
+  border: 3px solid #00ff9f;
+  border-radius: 20px;
+  box-shadow: 0 0 30px #00ff9f;
+  max-width: 600px;
+  width: 90%;
+}
+
+.form {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.son {
+  font-size: 24px;
+  padding: 8px 12px;
+  border: 2px solid #00ff9f;
+  background-color: black;
+  color: #00ff9f;
+  text-align: center;
+  border-radius: 8px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.son:focus {
+  box-shadow: 0 0 10px #00ff9f;
+}
+
+.btn {
+  background: #00ff9f;
+  color: black;
+  font-size: 22px;
+  padding: 8px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #00ffaa;
+  box-shadow: 0 0 15px #00ffaa;
+}
+
+.div {
+  font-size: 20px;
+  font-weight: bold;
+  padding: 30px 20px;
+  background: rgba(0, 0, 0, 0.7);
+  border-radius: 10px;
+  border: 2px solid #00ff9f;
+  min-height: 120px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+}
+
+/* Color feedback */
+.green {
+  color: #00ff66;
+}
+.purple {
+  color: #d57dff;
+}
+.blue {
+  color: #66aaff;
+}
+
+/* 📱 Media Queries */
+@media (max-width: 600px) {
+  .son {
+    font-size: 20px;
+    width: 100%;
+  }
+
+  .btn {
+    font-size: 20px;
+    width: 100%;
+  }
+
+  .div {
+    font-size: 18px;
+    padding: 20px;
+  }
+
+  .all {
+    padding: 25px;
+  }
+}
